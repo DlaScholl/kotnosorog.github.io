@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Мейн-кун — большая кошка с характером</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: #f4f1ea;
+    color: #2b2b2b;
+    line-height: 1.55;
+  }
+  .hero {
+    background: linear-gradient(135deg, #2e3a2c 0%, #4a5a40 100%);
+    color: #f4f1ea;
+    padding: 72px 24px 56px;
+    text-align: center;
+  }
+  .hero h1 { font-size: clamp(28px, 5vw, 48px); letter-spacing: .5px; margin-bottom: 12px; }
+  .hero p { font-size: clamp(15px, 2.4vw, 19px); max-width: 640px; margin: 0 auto; opacity: .92; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 48px 20px; }
+  h2 { font-size: 24px; margin-bottom: 18px; color: #2e3a2c; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-bottom: 40px; }
+  .card { background: #fff; border-radius: 14px; padding: 22px; box-shadow: 0 2px 10px rgba(0,0,0,.06); }
+  .card h3 { font-size: 17px; margin-bottom: 8px; color: #4a5a40; }
+  .card p { font-size: 15px; color: #555; }
+  .stat-row { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 40px; }
+  .stat { background: #fff; border-radius: 14px; padding: 18px 20px; flex: 1 1 180px; box-shadow: 0 2px 10px rgba(0,0,0,.06); text-align: center; }
+  .stat b { display: block; font-size: 26px; color: #2e3a2c; }
+  .stat span { font-size: 14px; color: #666; }
+  ul { list-style: none; }
+  li { padding: 8px 0 8px 22px; position: relative; font-size: 16px; }
+  li::before { content: "▸"; position: absolute; left: 0; color: #4a5a40; }
+  .note { background: #eaf3ea; border-left: 4px solid #4a5a40; padding: 16px 20px; border-radius: 8px; font-size: 15px; color: #333; }
+  footer { text-align: center; padding: 28px 20px; color: #777; font-size: 14px; }
+</style>
+</head>
+<body>
+  <section class="hero">
+    <h1>Мейн-кун</h1>
+    <p>Самая крупная домашняя кошка: кисточки на ушах, «дикий» взгляд и характер, который не спутать ни с кем.</p>
+  </section>
+
+  <div class="wrap">
+    <h2>Коротко о породе</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Размер</h3>
+        <p>Коты 7–10 кг, кошки 5–7 кг. Длина тела до 1 м с хвостом — это не слух, а стандарт породы.</p>
+      </div>
+      <div class="card">
+        <h3>Шерсть</h3>
+        <p>Густой водоотталкивающий покров с плотным подшёрстком. Линька заметная — вычёсывание 2–3 раза в неделю обязательно.</p>
+      </div>
+      <div class="card">
+        <h3>Характер</h3>
+        <p>Не «диванная подушка»: умный, разговорчивый, ходит за хозяином по пятам. Многие любят воду и приносят игрушки.</p>
+      </div>
+    </div>
+
+    <h2>Цифры</h2>
+    <div class="stat-row">
+      <div class="stat"><b>12–15</b><span>лет — обычный срок жизни</span></div>
+      <div class="stat"><b>4–5</b><span>кг — вес котёнка к году</span></div>
+      <div class="stat"><b>25–30</b><span>см — высота в холке у взрослого</span></div>
+    </div>
+
+    <h2>Что учесть до покупки</h2>
+    <ul>
+      <li><b>Место.</b> Мейн-куну нужен простор: большая лежанка, когтеточка-панель и место для беготни, а не угол в коридоре.</li>
+      <li><b>Корм.</b> Склонность к набору веса — корм по норме, а не «сколько съест». Взвешивайте раз в месяц.</li>
+      <li><b>Генетика.</b> Проверяйте заводчика на HCM (гипертрофическая кардиомиопатия) и дисплазию — тесты родителей, а не слова.</li>
+      <li><b>Шерсть.</b> Без вычёсывания колтуны за месяц; в период линьки — ежедневно 5 минут.</li>
+      <li><b>Вода.</b> Многие пьют только из фонтанчика — миску с водой ставьте подальше от корма.</li>
+    </ul>
+
+    <div class="note" style="margin-top:24px">
+      Мейн-кун — не порода «для красоты». Это 10–15 лет ежедневного общения: кот будет «разговаривать» с вами, встречать у двери и участвовать во всём, что вы делаете дома.
+    </div>
+  </div>
+
+  <footer>Страница собрана как одностраничник — скопируйте HTML в файл <code>index.html</code> и откройте в браузере.</footer>
+</body>
+</html>
